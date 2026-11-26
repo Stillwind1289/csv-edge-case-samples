@@ -1,0 +1,25 @@
+account_id,company_name,contact_email,plan_tier,mrr_usd,signup_date,region
+ACC-1001,Alderwood Logistics,billing@alderwood.example,Business,299.00,2025-01-14,us-west
+ACC-1002,Bramble & Finch Studio,accounts@bramblefinch.example,Pro,79.00,2025-02-03,eu-west
+ACC-1003,Cedar Peak Analytics,ops@cedarpeak.example,Enterprise,1250.00,2025-02-19,us-east
+ACC-1001,Alderwood Logistics,billing@alderwood.example,Business,299.00,2025-01-14,us-west
+ACC-1004,Dusklight Labs,finance@dusklight.example,Starter,29.00,2025-03-08,ap-south
+ACC-1005,Elmhurst Robotics,ap@elmhurstrobotics.example,Enterprise,2400.00,2025-03-22,us-west
+ACC-1002,Bramble & Finch Studio,ACCOUNTS@BRAMBLEFINCH.EXAMPLE,Pro,79.00,2025-02-03,eu-west
+ACC-1006,Fathom Marine Systems,billing@fathommarine.example,Business,349.00,2025-04-01,eu-north
+ACC-1003,Cedar Peak Analytics,ops@cedarpeak.example,Enterprise,1450.00,2025-02-19,us-east
+ACC-1007,Gale Force Freight,team@galeforce.example,Pro,79.00,2025-04-17,us-central
+ACC-1008,Harborline Retail,pay@harborline.example,Business,299.00,2025-05-05,us-east
+ACC-1005,Elmhurst Robotics,ap@elmhurstrobotics.example,Enterprise,2400.00,2025-03-22,us-west
+ACC-1009,Ironwood BioHealth,procurement@ironwood.example,Enterprise,3100.00,2025-05-19,eu-central
+ACC-1010,Juniper Cloud Co,billing@junipercloud.example,Starter,29.00,2025-06-02,us-west
+ACC-1011,Kestrel Manufacturing,finance@kestrelmfg.example,Business,499.00,2025-06-14,us-east
+ACC-1012,Linden Architectural,studio@lindenarch.example,Pro,99.00,2025-07-01,eu-west
+ACC-1010,Juniper Cloud Co.,billing@junipercloud.example,Pro,79.00,2025-06-02,us-west
+ACC-1013,Marigold Publishing,ap@marigoldpress.example,Starter,29.00,2025-07-20,us-central
+ACC-1014,Northstar Cold Chain,dispatch@northstarcold.example,Business,399.00,2025-08-04,ca-central
+ACC-1008,Harborline Retail,pay@harborline.example,Business,299.00,2025-05-05,us-east
+ACC-1015,Ochre Textiles,orders@ochretextiles.example,Pro,79.00,2025-08-29,eu-south
+ACC-1016,Pinecone Telemetry,admin@pineconetel.example,Enterprise,1800.00,2025-09-11,us-west
+ACC-1017,Quarry Stone Supply,billing@quarrystone.example,Starter,29.00,2025-09-25,us-east
+ACC-1018,Redwing Avionics,vendor@redwingav.example,Enterprise,4200.00,2025-10-08,us-west

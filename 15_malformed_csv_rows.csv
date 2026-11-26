@@ -1,0 +1,9 @@
+contact_id,full_name,company,email,phone,notes
+CRM-101,Alice Vance,Northwind Freight,alice@northwind.example,+1-555-0101,Valid baseline row
+CRM-102,John "Jack" Mercer,Meridian Mfg,jack@meridian.example,+1-555-0102,Unescaped quotes inside unquoted field
+CRM-103,"Evelyn "Evie" Shaw",Harbor Labs,evie@harbor.example,+1-555-0103,Single unescaped quote inside quoted field
+CRM-104,Marcus"Sterling,Apex Tools,marcus@apextools.example,+1-555-0104,Stray quote mid-unquoted field
+CRM-105,"Suite 200" North,Oakridge Partners,info@oakridge.example,+1-555-0105,Trailing text immediately after closing quote
+CRM-106,Nora Lindqvist,Boreal Bio,nora@boreal.example,+1-555-0106,"Unclosed opening quote at end of record
+CRM-107,Devon Brooks,Summit Logistics,devon@summit.example,+1-555-0107,Valid row following unclosed quote test
+CRM-108,Priya Nair,Redwood Cloud,"priya@redwood.example" ,+1-555-0108,Trailing space after closing quote
